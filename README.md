@@ -1,1 +1,1 @@
-# proyecto_responsiva
+# week2-rd-responsive-hw-starter
